@@ -10,7 +10,17 @@ class MainApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const MaterialApp(
-      home: Scaffold(body: Center(child: Text('Hello World!'))),
+      initialRoute: '/',
+      routes: {
+        '/': (context) => const Scaffold(
+              body: Center(
+                child: Text(
+                  'Akkam jirtu! Kun appii jalqabaati.',
+                  style: TextStyle(fontSize: 24),
+                ),
+              ),
+            ),
+      },
     );
   }
 }
